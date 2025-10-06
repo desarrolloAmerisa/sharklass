@@ -1,0 +1,11 @@
+# HTTrack Website Copier Cookie File
+# This file format is compatible with Netscape cookies
+sharklas.com	TRUE	/	FALSE	1999999999	_tracking_consent	3.AMPS_MXYUC_f_f_DFt9VSRHRSWwEB3DP41cZg
+sharklas.com	TRUE	/	FALSE	1999999999	_landing_page	%2F
+sharklas.com	TRUE	/	FALSE	1999999999	_shopify_essential	:AZmGolGEAAEABjEbedUAT-XUyqqwQUf5eQDQonmK-vqFo1uKfMXYVhsb3JHgtAUDOPD7ldB1O_vF2KPEQ7fb4AKFvbeH21SBJMZzkH6jXV1AfaTEp30e0CzOq9MSic8z9_3vqC0-ToMqfM9NUOMgKb3eatzX9CZMeuCRSE2_C8EUpuwiHd4NAWLTGd5oX-hvFI8taS4xx4WV45KLLpIq-yzZasw4ffSzB85niaczwh_lygvscAdljC6UoXvVHSMiQplDAtStMLAJn-2sSfk:
+sharklas.com	TRUE	/	FALSE	1999999999	Priority	High
+sharklas.com	TRUE	/	FALSE	1999999999	localization	MX
+sharklas.com	TRUE	/	FALSE	1999999999	_shopify_y	80da8ba0-a626-4a8d-a616-b1c7ed249f40
+sharklas.com	TRUE	/	FALSE	1999999999	_shopify_s	22dfac7a-2c9e-4050-80ca-3f9f617d409f
+sharklas.com	TRUE	/	FALSE	1999999999	SameSite	Lax
+

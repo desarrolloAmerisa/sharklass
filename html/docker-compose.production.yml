@@ -1,0 +1,22 @@
+version: '3.8'
+
+services:
+  sharklas-web:
+    build:
+      context: .
+      dockerfile: Dockerfile.production
+    ports:
+      - "80:80"
+      - "443:443"
+    restart: unless-stopped
+    volumes:
+      - ./logs:/var/log/nginx
+      - letsencrypt:/etc/letsencrypt
+      - certbot-www:/var/www/certbot
+    environment:
+      - DOMAIN=your-domain.com
+      - EMAIL=your-email@example.com
+
+volumes:
+  letsencrypt:
+  certbot-www:

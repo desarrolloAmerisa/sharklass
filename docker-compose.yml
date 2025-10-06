@@ -1,0 +1,32 @@
+services:
+  sharklas-site:
+    image: nginx:latest
+    container_name: sharklas-site
+    restart: always
+    expose:
+      - "80"
+    volumes:
+      - /srv/nginx/conf.d/site-http.conf:/etc/nginx/conf.d/default.conf:ro
+      - /srv/nginx/html:/usr/share/nginx/html:ro
+    networks:
+      - webnet
+
+  nginx-proxy:
+    image: nginx:latest
+    container_name: nginx-proxy
+    restart: always
+    ports:
+      - "80:80"
+      - "443:443"
+    volumes:
+      - /srv/nginx/conf.d/site.conf:/etc/nginx/conf.d/default.conf:ro
+      - /srv/nginx/ssl:/etc/nginx/ssl:ro
+      - /srv/nginx/html:/usr/share/nginx/html:ro
+    depends_on:
+      - sharklas-site
+    networks:
+      - webnet
+
+networks:
+  webnet:
+    driver: bridge

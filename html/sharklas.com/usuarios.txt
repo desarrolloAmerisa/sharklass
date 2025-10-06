@@ -1,0 +1,5 @@
+alan@gmail.com:alan123
+admin@sharklas.com:admin2024
+cliente1@test.com:pass123
+cliente2@test.com:pass456
+vendedor@sharklas.com:vendedor123

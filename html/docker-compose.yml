@@ -1,0 +1,13 @@
+version: '3.8'
+
+services:
+  sharklas-web:
+    build: .
+    ports:
+      - "80:80"
+    restart: unless-stopped
+    volumes:
+      - ./logs:/var/log/nginx
+    environment:
+      - NGINX_HOST=localhost
+      - NGINX_PORT=80
